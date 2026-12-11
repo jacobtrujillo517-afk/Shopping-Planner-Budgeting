@@ -28,5 +28,5 @@ run faster than the other two but does not always produce the best combination.
 
 The first 4 cases will result in the same combinations, however we later prove dynamic programming to be the better algorithm
 for this experiment by forcing two cases: 
-  20 items and $96
+  20 items and $96, 
   10 items and $25
